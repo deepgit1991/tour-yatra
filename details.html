@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tour Details</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+ 
+<link href="css/styles.css" rel="stylesheet">
+<style>
+
+body{
+    background:#f8f9fa;
+}
+
+
+</style>
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm sticky-top custom-navbar">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="assets/t-y-logo.png"
+                 alt="Tour & Yatra"
+                 class="logo-img">
+
+            <div class="ms-2">
+                <span class="brand-tour">Tour</span>
+                <span class="brand-yatra">&nbsp;&Yatra</span>
+            </div>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                    href="#"
+                    id="packagesDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                        Packages
+                    </a>
+
+                    <ul class="dropdown-menu shadow border-0">
+                        <li>
+                            <a class="dropdown-item" href="lonavala.html">
+                                Lonavala Tour
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="mahabaleshwar.html">
+                                Mahabaleshwar Tour
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="tarkarli.html">
+                                Tarkarli Beach Tour
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="shirdi.html">
+                                Shirdi Tour
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="ajanta-ellora.html">
+                                Ajanta Ellora Tour
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="ganpatipule.html">
+                                Ganpatipule Tour
+                            </a>
+                        </li>
+
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item fw-bold text-warning"
+                            href="packages.html">
+                                View All Packages
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                    href="#"
+                    id="destinationDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                        Destinations
+                    </a>
+
+                    <ul class="dropdown-menu shadow border-0">
+
+                        <li>
+                            <a class="dropdown-item" href="lonavala.html">
+                                🌄 Lonavala
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="mahabaleshwar.html">
+                                🍓 Mahabaleshwar
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="matheran.html">
+                                🚂 Matheran
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="tarkarli.html">
+                                🏖️ Tarkarli
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="ganpatipule.html">
+                                🏝️ Ganpatipule
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="alibaug.html">
+                                🌊 Alibaug
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="shirdi.html">
+                                🛕 Shirdi
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="trimbakeshwar.html">
+                                🕉️ Trimbakeshwar
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="ajanta-ellora.html">
+                                🏛️ Ajanta & Ellora
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="nashik.html">
+                                🍇 Nashik
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="kolhapur.html">
+                                👑 Kolhapur
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="panchgani.html">
+                                🌿 Panchgani
+                            </a>
+                        </li>
+
+                        <li><hr class="dropdown-divider"></li>
+
+                        <li>
+                            <a class="dropdown-item fw-bold text-warning"
+                            href="destinations.html">
+                                View All Destinations
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+
+            </ul>
+
+            <a href="#" class="btn book-btn ms-lg-3 mt-3 mt-lg-0">
+                Book Now
+            </a>
+        </div>
+
+    </div>
+</nav>
+<!-- Hero Banner -->
+
+<section class="tour-banner">
+
+<div class="container">
+
+<div class="banner-content">
+
+<div>
+
+<h1 class="display-4 fw-bold">
+Goa Beach Holiday Package
+</h1>
+
+<p>
+Home / Packages / Goa Tour
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section class="py-5">
+
+<div class="container">
+
+<h2 class="fw-bold mb-4">Tour Gallery</h2>
+
+        <div class="row g-3">
+
+    <div class="col-md-6">
+        <img src="assets/goa1.jpeg" class="gallery-img">
+    </div>
+
+    <div class="col-md-6">
+        <img src="assets/goa2.jpeg" class="gallery-img">
+    </div>
+
+    <div class="col-md-4">
+        <img src="assets/goa3.jpeg" class="gallery-img">
+    </div>
+
+    <div class="col-md-4">
+        <img src="assets/goa3.jpeg" class="gallery-img">
+    </div>
+
+    <div class="col-md-4">
+        <img src="assets/goa2.jpeg" class="gallery-img">
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Details -->
+
+<section class="pb-5">
+
+<div class="container">
+
+<div class="row">
+
+<!-- Left -->
+
+<div class="col-lg-8">
+
+<div class="bg-white p-4 rounded shadow-sm">
+
+<h2 class="fw-bold mb-3">
+Tour Overview
+</h2>
+
+<p>
+Enjoy a wonderful Goa vacation with beautiful beaches,
+water sports, nightlife, sightseeing and luxury stay.
+Perfect package for couples and families.
+</p>
+
+</div>
+
+<!-- Features -->
+
+<div class="row mt-4">
+
+<div class="col-md-3">
+<div class="feature-box">
+<h5>4 Days</h5>
+<p>Duration</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="feature-box">
+<h5>Goa</h5>
+<p>Destination</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="feature-box">
+<h5>10+</h5>
+<p>Group Size</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="feature-box">
+<h5>4 Star</h5>
+<p>Hotel</p>
+</div>
+</div>
+
+</div>
+
+<!-- Highlights -->
+
+<div class="bg-white p-4 rounded shadow-sm mt-4">
+
+<h3>Highlights</h3>
+
+<ul>
+<li>Beach Activities</li>
+<li>Luxury Hotel Stay</li>
+<li>Airport Transfer</li>
+<li>Water Sports</li>
+<li>North & South Goa Sightseeing</li>
+</ul>
+
+</div>
+
+<!-- Included -->
+
+<div class="bg-white p-4 rounded shadow-sm mt-4">
+
+<div class="row">
+
+<div class="col-md-6">
+
+<h4>Included</h4>
+
+<ul>
+<li>Hotel Stay</li>
+<li>Breakfast</li>
+<li>Sightseeing</li>
+<li>Transfers</li>
+</ul>
+
+</div>
+
+<div class="col-md-6">
+
+<h4>Excluded</h4>
+
+<ul>
+<li>Flight Tickets</li>
+<li>Personal Expenses</li>
+<li>Travel Insurance</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Itinerary -->
+
+<div class="bg-white p-4 rounded shadow-sm mt-4">
+
+<h3>Tour Itinerary</h3>
+
+<div class="accordion" id="tourAccordion">
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+<button class="accordion-button"
+data-bs-toggle="collapse"
+data-bs-target="#day1">
+Day 1 Arrival
+</button>
+</h2>
+
+<div id="day1"
+class="accordion-collapse collapse show">
+
+<div class="accordion-body">
+Arrival and hotel check-in.
+</div>
+
+</div>
+
+</div>
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+<button class="accordion-button collapsed"
+data-bs-toggle="collapse"
+data-bs-target="#day2">
+Day 2 North Goa
+</button>
+</h2>
+
+<div id="day2"
+class="accordion-collapse collapse">
+
+<div class="accordion-body">
+Beach sightseeing and water sports.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Reviews -->
+
+<div class="bg-white p-4 rounded shadow-sm mt-4">
+
+<h3>Customer Reviews</h3>
+
+<div class="border-bottom pb-3 mb-3">
+★★★★★ Excellent Tour
+</div>
+
+<div>
+★★★★★ Amazing Experience
+</div>
+
+</div>
+
+</div>
+
+<!-- Right -->
+
+<div class="col-lg-4">
+
+<div class="booking-card">
+
+<div class="card border-0 shadow">
+
+<div class="card-body">
+
+<h2 class="text-primary fw-bold">
+₹24,999
+</h2>
+
+<p>Per Person</p>
+
+<hr>
+
+<p>📍 Goa</p>
+<p>⏰ 4 Days / 3 Nights</p>
+<p>⭐ 4.8 Rating</p>
+
+<button class="btn btn-primary w-100 mb-2">
+Book Now
+</button>
+
+<button class="btn btn-success w-100">
+WhatsApp Enquiry
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Popular Tours -->
+
+<section class="py-5 bg-white">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Popular Tours</h2>
+            <p class="text-muted">Explore our most loved destinations</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Tour Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="tour-card">
+                    <img src="assets/kashmir.jpeg" alt="Kashmir Tour">
+
+                    <div class="tour-overlay">
+                        <h4>Kashmir Tour</h4>
+                        <p>Starting From ₹29,999</p>
+                        <a href="details.html" class="btn btn-light btn-sm">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tour Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="tour-card">
+                    <img src="assets/manali.jpeg" alt="Manali Tour">
+
+                    <div class="tour-overlay">
+                        <h4>Manali Tour</h4>
+                        <p>Starting From ₹19,999</p>
+                        <a href="details.html" class="btn btn-light btn-sm">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tour Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="tour-card">
+                    <img src="assets/goa.jpeg" alt="Goa Tour">
+
+                    <div class="tour-overlay">
+                        <h4>Goa Tour</h4>
+                        <p>Starting From ₹14,999</p>
+                        <a href="details.html" class="btn btn-light btn-sm">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tour Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="tour-card">
+                    <img src="assets/dubai.jpeg" alt="Dubai Tour">
+
+                    <div class="tour-overlay">
+                        <h4>Dubai Tour</h4>
+                        <p>Starting From ₹49,999</p>
+                        <a href="details.html" class="btn btn-light btn-sm">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tour Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="tour-card">
+                    <img src="assets/bali.jpeg" alt="Bali Tour">
+
+                    <div class="tour-overlay">
+                        <h4>Bali Tour</h4>
+                        <p>Starting From ₹39,999</p>
+                        <a href="details.html" class="btn btn-light btn-sm">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tour Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="tour-card">
+                    <img src="assets/thailand.jpeg" alt="Thailand Tour">
+
+                    <div class="tour-overlay">
+                        <h4>Thailand Tour</h4>
+                        <p>Starting From ₹34,999</p>
+                        <a href="details.html" class="btn btn-light btn-sm">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer-section pt-5 pb-3">
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Company Info -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <img src="assets/t-y-logo.png" alt="Logo" height="60">
+
+                <p class="mt-3">
+                    Discover the world's most amazing destinations with our
+                    carefully crafted tour packages. Your journey begins here.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h5>Quick Links</h5>
+
+                <ul class="list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Tours</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Tour Packages -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h5>Popular Tours</h5>
+
+                <ul class="list-unstyled">
+                    <li><a href="#">Kashmir Tour</a></li>
+                    <li><a href="#">Manali Tour</a></li>
+                    <li><a href="#">Goa Tour</a></li>
+                    <li><a href="#">Dubai Tour</a></li>
+                    <li><a href="#">Bali Tour</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h5>Contact Info</h5>
+
+                <p>
+                    <i class="fas fa-map-marker-alt me-2"></i>
+                    Pune, Maharashtra, India
+                </p>
+
+                <p>
+                    <i class="fas fa-phone-alt me-2"></i>
+                    +91 9876543210
+                </p>
+
+                <p>
+                    <i class="fas fa-envelope me-2"></i>
+                    info@travelwebsite.com
+                </p>
+
+                <p>
+                    <i class="fas fa-clock me-2"></i>
+                    Mon - Sat : 9 AM - 7 PM
+                </p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6 text-center text-md-start">
+                © 2026 Travel Yatra. All Rights Reserved.
+            </div>
+
+            <div class="col-md-6 text-center text-md-end">
+                Designed & Developed By Travel Yatra
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+ 
+
+</body>
+</html>
