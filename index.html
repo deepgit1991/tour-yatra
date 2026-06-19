@@ -25,7 +25,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     <div class="container">
 
         <!-- Logo -->
-        <a class="navbar-brand d-flex align-items-center" href="#">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
             <img src="assets/t-y-logo.png"
                  alt="Tour & Yatra"
                  class="logo-img">
@@ -48,7 +48,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
             <ul class="navbar-nav ms-auto">
 
                 <li class="nav-item">
-                    <a class="nav-link active" href="#">Home</a>
+                    <a class="nav-link active" href="index.html">Home</a>
                 </li>
 
                 <li class="nav-item dropdown">
@@ -125,73 +125,73 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
                         <li>
                             <a class="dropdown-item" href="lonavala.html">
-                                🌄 Lonavala
+                                Lonavala
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="mahabaleshwar.html">
-                                🍓 Mahabaleshwar
+                                 Mahabaleshwar
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="matheran.html">
-                                🚂 Matheran
+                                Matheran
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="tarkarli.html">
-                                🏖️ Tarkarli
+                                Tarkarli
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="ganpatipule.html">
-                                🏝️ Ganpatipule
+                                Ganpatipule
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="alibaug.html">
-                                🌊 Alibaug
+                                 Alibaug
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="shirdi.html">
-                                🛕 Shirdi
+                                 Shirdi
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="trimbakeshwar.html">
-                                🕉️ Trimbakeshwar
+                                 Trimbakeshwar
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="ajanta-ellora.html">
-                                🏛️ Ajanta & Ellora
+                                 Ajanta & Ellora
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="nashik.html">
-                                🍇 Nashik
+                                 Nashik
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="kolhapur.html">
-                                👑 Kolhapur
+                                 Kolhapur
                             </a>
                         </li>
 
                         <li>
                             <a class="dropdown-item" href="panchgani.html">
-                                🌿 Panchgani
+                                 Panchgani
                             </a>
                         </li>
 
@@ -199,7 +199,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
                         <li>
                             <a class="dropdown-item fw-bold text-warning"
-                            href="destinations.html">
+                            href="packages.html">
                                 View All Destinations
                             </a>
                         </li>
@@ -208,7 +208,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#">Contact</a>
+                    <a class="nav-link" href="contact-us.html">Contact</a>
                 </li>
 
             </ul>
@@ -825,7 +825,7 @@ class="card-img-top">
                     <li><a href="#">About Us</a></li>
                     <li><a href="#">Tours</a></li>
                     <li><a href="#">Destinations</a></li>
-                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
                 </ul>
             </div>
 
@@ -925,6 +925,27 @@ function searchPackages() {
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+   
+new Swiper(".holidaySwiper", {
+
+    slidesPerView:1,
+    spaceBetween:30,
+
+    autoplay:{
+        delay:3500,
+        disableOnInteraction:false,
+    },
+
+    pagination:{
+        el:".swiper-pagination",
+        clickable:true
+    },
+
+    loop:true
+
+}); 
+</script>
 <script src="js/scripts.js"></script>
 </body>
 </html>

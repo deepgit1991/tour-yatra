@@ -7,24 +7,6 @@
 // Use this file to add JavaScript to your project
 
 
-new Swiper(".holidaySwiper", {
-
-    slidesPerView:1,
-    spaceBetween:30,
-
-    autoplay:{
-        delay:3500,
-        disableOnInteraction:false,
-    },
-
-    pagination:{
-        el:".swiper-pagination",
-        clickable:true
-    },
-
-    loop:true
-
-});
 // scroll Up Down //
 
 const scrollBtn = document.getElementById("scrollTopBtn");
