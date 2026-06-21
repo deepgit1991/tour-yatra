@@ -763,6 +763,27 @@ textarea.form-control{
     margin-bottom:10px;
 }
 /* contact.us */
+/* about us page  */
+.about-banner{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('../assets/about-us.png');
+    background-size:cover;
+    background-position:center;
+    padding:140px 0;
+}
+.about-banner h1{
+    font-size:60px;
+    font-weight:700;
+}
+.bg-banner3{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('../assets/bg-about.jpeg');
+    background-size:cover;
+    background-position:center;
+    padding:140px 0;
+    
+}
+/* about us page  */
 /* theme */
 .body-theme-bgcolor{
     background-color: #f8fafc;   
@@ -782,4 +803,13 @@ textarea.form-control{
 }
 .package-card h5{
     font-size: 18px;
+}
+.bg-primary{
+background: linear-gradient(
+135deg,
+#ff6b00 0%,
+#ff8c00 30%,
+#ffa726 65%,
+#ffd54f 100%
+);
 }
